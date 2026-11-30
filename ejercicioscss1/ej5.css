@@ -1,0 +1,25 @@
+body {
+    height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+
+.caja {
+    width: 200px;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blue;
+    color: white;
+    border-radius: 10px;
+    transition: transform 0.4s, background-color 0.4s;
+}
+
+.caja:hover {
+    transform: scale(1.2) rotate(10deg);
+    background-color: #ff33c2;
+}
